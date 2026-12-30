@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Yoga </title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="sidebar">
+        <div class="user-badge">YR</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#skill">Keahlian</a></li>
+            <li><a href="#gallery">Portofolio</a></li>
+            <li><a href="#contact">Hubungi</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <section id="home" class="section">
+            <div class="hero-text">
+    <h5 class="hi-text">Hi, Saya Yoga<span class="typing"></span></h5>
+    <h1>Selamat datang di website portofolio saya.</h1>
+    <p class="sub-text">Saya adalah pelajar RPL yang hobi ngoding dan desain UI/UX. Fokus saya adalah membuat web yang simpel tapi fungsional.</p>
+    
+    <div class="hero-btns" style="margin-top: 25px; display: flex; gap: 15px; align-items: center;">
+        <a href="#gallery" class="btn-primary">Lihat Proyek</a>
+        <div class="social-links" style="display: flex; gap: 15px; margin-left: 10px;">
+            <a href="#" style="color: #8492a6; font-size: 20px;"><i class="fab fa-instagram"></i></a>
+            <a href="#" style="color: #8492a6; font-size: 20px;"><i class="fab fa-github"></i></a>
+        </div>
+    </div>
+</div>
+
+            <div class="hero-flex-container">
+                <div class="hero-image-card">
+                    <img src="IMG/foto-yoga.jpg" alt="Yoga">
+                    <div class="image-info">
+                        <span>Yoga Ramdhany</span
+                        <span>10 PPLG 3</span>
+                    </div>
+                </div>
+
+        </section>
+
+        <section id="skill" class="section">
+    <div class="card-container">
+        <h3>Keahlian</h3>
+        <div class="skill-tags">
+            <div class="tag-box">
+                <i class="fab fa-html5"></i>
+                <span>HTML</span>
+            </div>
+            <div class="tag-box">
+                <i class="fab fa-css3-alt"></i>
+                <span>CSS</span>
+            </div>
+            <div class="tag-box">
+                <i class="fab fa-js"></i>
+                <span>JS</span>
+            </div>
+            <div class="tag-box">
+                <i class="fab fa-php"></i>
+                <span>PHP</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section id="gallery" class="section">
+    <div class="card-container">
+        <h3 class="section-title"><i class="fas fa-briefcase"></i> Portofolio Yoga</h3>
+        <p style="color: #8492a6; margin-bottom: 25px; font-size: 14px;">Berikut adalah beberapa hasil proyek dan desain yang telah saya kerjakan.</p>
+        
+       <div class="portfolio-card">
+    <video autoplay loop muted playsinline class="portfolio-video">
+        <source src="IMG/project1.mp4" type="video/mp4">
+    </video>
+    <div class="portfolio-info">
+        <h4>Web Design Portofolio</h4>
+        <span>UI/UX Design</span>
+    </div>
+</div>
+
+<div class="portfolio-card">
+    <video autoplay loop muted playsinline class="portfolio-video">
+        <source src="IMG/project2.mp4" type="video/mp4">
+    </video>
+    <div class="portfolio-info">
+        <h3>PowerPoint</h3>
+        <p>Design</p>
+    </div>
+</div>
+
+<div class="portfolio-card">
+    <video autoplay loop muted playsinline class="portfolio-video">
+        <source src="IMG/project3.mp4" type="video/mp4">
+    </video>
+    <div class="portfolio-info">
+        <h4>Game</h4>
+        <span>Mobile Legends</span>
+    </div>
+</div>
+</section>
+
+        <section id="contact" class="section">
+    <div class="card-container">
+        <h3><i class="fas fa-envelope"></i> Hubungi Saya</h3>
+        <p style="color: #8492a6; margin-bottom: 25px;">Punya pertanyaan atau ingin kerja sama? Kirim pesan atau hubungi Saya lewat sosmed!</p>
+
+        <div class="contact-wrapper">
+            <form action="#" class="contact-form">
+                <div class="input-group">
+                    <input type="text" placeholder="Nama Anda" required>
+                </div>
+                <div class="input-group">
+                    <input type="email" placeholder="Email Anda" required>
+                </div>
+                <div class="input-group">
+                    <textarea placeholder="Pesan Anda" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn-send">
+                    <span>Kirim Pesan</span> <i class="fas fa-paper-plane"></i>
+                </button>
+            </form>
+
+            <div class="social-contact">
+                <h4>Atau lewat:</h4>
+                <div class="social-cards">
+                    <a href="https://wa.me/+6282118249470" target="_blank" class="social-box wa">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                    <a href="https://instagram.com/ramdgaa_" target="_blank" class="social-box ig">
+                        <i class="fab fa-instagram"></i>
+                        <span>Instagram</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    </main>
+    <audio id="bgMusic" loop>
+    <source src="AUDIO/instrument.mp3.mpeg" type="audio/mpeg">
+</audio>
+
+<audio id="clickSound">
+    <source src="AUDIO/click.mp3.mpeg" type="audio/mpeg">
+</audio>
+    <script src="JS/script.js"></script>
+</body>
+</html>

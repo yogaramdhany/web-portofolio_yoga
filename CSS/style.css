@@ -1,0 +1,291 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+body { background-color: #050a0f; color: #ffffff; display: flex; }
+
+/* Sidebar - Teks Tegak di Kiri */
+.sidebar {
+    width: 180px;
+    height: 100vh;
+    background-color: #080d14;
+    position: fixed;
+    padding: 30px 20px;
+    border-right: 1px solid #1a222d;
+}
+.user-badge {
+    background: #102a43; color: #33a1fd;
+    width: 45px; height: 45px; border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: bold; margin-bottom: 40px;
+}
+.sidebar ul { list-style: none; }
+.sidebar ul li { margin-bottom: 20px; }
+.sidebar ul li a { color: #8492a6; text-decoration: none; font-size: 15px; transition: 0.3s; }
+.sidebar ul li a:hover { color: #33a1fd; }
+
+/* Main Content Area */
+.main-content { margin-left: 180px; width: 100%; padding: 40px; }
+.section { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; }
+
+h1 { font-size: 32px; margin: 10px 0; }
+.greeting { color: #33a1fd; font-weight: bold; }
+
+/* Layout Foto Berjejeran (Syahid Kiri, Yoga Kanan) */
+.hero-flex-container { display: flex; gap: 20px; margin-top: 20px; }
+.hero-image-card {
+    background: #0f172a; padding: 15px; border-radius: 15px;
+    border: 1px solid #1e293b; width: 280px;
+}
+.hero-image-card img { width: 100%; border-radius: 10px; height: 220px; object-fit: cover; background: #222; }
+.image-info { display: flex; justify-content: space-between; margin-top: 10px; font-size: 11px; color: #64748b; }
+
+/* Card & Form Styling */
+.card-container { background: #0f172a; padding: 25px; border-radius: 15px; border: 1px solid #1e293b; }
+.tag { background: #1e293b; padding: 5px 12px; border-radius: 8px; font-size: 12px; margin-right: 5px; color: #94a3b8; border: 1px solid #334155; }
+input, textarea { width: 100%; background: #1a222d; border: 1px solid #334155; padding: 12px; border-radius: 8px; color: white; margin: 10px 0; }
+.btn-primary { background: #0076a8; color: white; padding: 10px 20px; border: none; border-radius: 8px; cursor: pointer; font-weight: bold; }
+/* Styling untuk Box Keahlian dengan Logo */
+.skill-tags {
+    display: flex;
+    gap: 20px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.tag-box {
+    background: #1e293b;
+    border: 1px solid #334155;
+    padding: 20px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column; /* Biar logo di atas, teks di bawah */
+    align-items: center;
+    min-width: 80px;
+    transition: 0.3s;
+}
+
+.tag-box:hover {
+    border-color: #33a1fd;
+    transform: translateY(-5px);
+}
+
+.tag-box i {
+    font-size: 30px; /* Ukuran Logo */
+    margin-bottom: 10px;
+    color: #33a1fd; /* Warna Logo Biru sesuai tema */
+}
+
+.tag-box span {
+    font-size: 14px;
+    font-weight: 500;
+    color: #94a3b8;
+}
+/* --- Tambahan Efek Latar Belakang & Animasi --- */
+
+body {
+    /* Menimpa background lama dengan gradasi cahaya biru halus */
+    background-color: #050a0f !important; 
+    background-image: 
+        radial-gradient(circle at 15% 15%, rgba(0, 118, 168, 0.15) 0%, transparent 35%),
+        radial-gradient(circle at 85% 85%, rgba(51, 161, 253, 0.1) 0%, transparent 35%) !important;
+    background-attachment: fixed;
+}
+
+/* Membuat efek garis grid (kotak-kotak tipis) */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-image: 
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px), 
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 50px 50px;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Bikin card kelihatan lebih "timbul" dan glow saat di-hover */
+.hero-image-card, .card-container {
+    background: rgba(15, 23, 42, 0.6); 
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(51, 161, 253, 0.2);
+    transition: all 0.4s ease;
+}
+
+.hero-image-card:hover, .tag-box:hover {
+    box-shadow: 0 0 25px rgba(51, 161, 253, 0.2);
+    border-color: rgba(51, 161, 253, 0.5);
+}
+
+/* Gabungkan saja jadi satu biar rapi di bagian bawah */
+.hero-image-card, .card-container {
+    background: rgba(15, 23, 42, 0.6); 
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(51, 161, 253, 0.1);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* Efek mantul dikit */
+}
+
+.hero-image-card:hover {
+    border-color: #33a1fd;
+    box-shadow: 0px 0px 30px rgba(51, 161, 253, 0.3); /* Glow lebih terang */
+    transform: translateY(-10px); /* Naik lebih tinggi biar keliatan */
+}
+/* --- Animasi Menu Sidebar Baru --- */
+
+.sidebar ul li a {
+    display: inline-block;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+    position: relative;
+}
+
+/* Efek pas mouse nempel */
+.sidebar ul li a:hover {
+    color: #33a1fd !important;
+    transform: translateX(12px) scale(1.1); /* Geser kanan + gede dikit */
+    text-shadow: 0 0 8px rgba(51, 161, 253, 0.6);
+}
+
+/* Garis indikator biru yang muncul di bawah teks */
+.sidebar ul li a::after {
+    content: "";
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: #33a1fd;
+    box-shadow: 0 0 10px #33a1fd;
+    transition: 0.3s ease;
+}
+
+.sidebar ul li a:hover::after {
+    width: 100%;
+}
+/* --- Styling Portofolio/Gallery --- */
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.portfolio-card {
+    background: rgba(30, 41, 59, 0.4);
+    border: 1px solid rgba(51, 161, 253, 0.1);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+.portfolio-img {
+    position: relative;
+    height: 180px;
+    overflow: hidden;
+}
+
+.portfolio-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.portfolio-info {
+    padding: 15px;
+}
+
+.portfolio-info h4 {
+    font-size: 16px;
+    color: #ffffff;
+    margin-bottom: 5px;
+}
+
+.portfolio-info span {
+    font-size: 12px;
+    color: #33a1fd;
+    font-weight: 500;
+}
+
+/* Animasi Hover Portofolio */
+.portfolio-card:hover {
+    transform: translateY(-8px);
+    border-color: #33a1fd;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.portfolio-card:hover img {
+    transform: scale(1.1); /* Gambar nge-zoom dikit */
+}
+
+/* Efek Overlay Biru pas di-hover */
+.overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(51, 161, 253, 0.2);
+    display: flex; align-items: center; justify-content: center;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.portfolio-card:hover .overlay {
+    opacity: 1;
+}
+
+.overlay i {
+    color: white;
+    font-size: 24px;
+}
+
+/* Styling Notifikasi Pop-up */
+.toast-msg {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #33a1fd;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    display: none; /* Sembunyi dulu */
+    animation: slideIn 0.5s forwards;
+    z-index: 1000;
+}
+
+@keyframes slideIn {
+    from { transform: translateX(100%); }
+    to { transform: translateX(0); }
+}
+/* Efek kursor ngetik kedip-kedip */
+.typing::after {
+    content: "|";
+    animation: blink 0.7s infinite;
+    margin-left: 5px;
+    color: #33a1fd;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+.portfolio-vid {
+    width: 100%;
+    aspect-ratio: 16 / 9; /* Bikin videonya jadi landscape standar */
+    object-fit: cover;    /* Biar videonya memenuhi kotak tanpa gepeng, sisanya terpotong rapi */
+    border-radius: 10px 10px 0 0;
+    display: block;
+}
+
+/* Pastiin juga kartu portofolionya punya tinggi yang sama */
+.portfolio-card {
+    background: #152238; /* Sesuaikan warna card lu */
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+.portfolio-video {
+    width: 100%;
+    aspect-ratio: 16 / 9; /* Ini biar semua kotak video tingginya sama rata */
+    object-fit: cover;    /* Biar gak gepeng */
+    border-radius: 10px 10px 0 0;
+    display: block;
+}
